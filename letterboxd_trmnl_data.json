@@ -1,8 +1,18 @@
 {
   "merge_variables": {
     "user": "NicoleP",
-    "update_time": "Nov 19, 2026 12:33 PM",
+    "update_time": "Dec 08, 2026 05:47 PM",
     "movies": [
+      {
+        "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+        "year": "2023",
+        "rating": 2.0,
+        "rating_display": "★★",
+        "review": "Really not good.",
+        "date": "Dec 07, 2026",
+        "date_short": "Dec 07",
+        "url": "https://letterboxd.com/nicolep/film/the-hunger-games-the-ballad-of-songbirds-snakes/"
+      },
       {
         "title": "Bad Apples",
         "year": "2025",
@@ -42,23 +52,13 @@
         "date": "Nov 10, 2026",
         "date_short": "Nov 10",
         "url": "https://letterboxd.com/nicolep/film/wicker/"
-      },
-      {
-        "title": "Digger",
-        "year": "2026",
-        "rating": 4.5,
-        "rating_display": "★★★★½",
-        "review": "“Please, there are women present”.\nBoth the most and least absurd movie I’ve ever seen.",
-        "date": "Nov 09, 2026",
-        "date_short": "Nov 09",
-        "url": "https://letterboxd.com/nicolep/film/digger-2026/"
       }
     ],
     "total_activities": 5,
-    "latest_title": "Bad Apples",
-    "latest_year": "2025",
-    "latest_rating": "★★★",
-    "latest_review": "Not bad (apples)",
-    "latest_date": "Nov 19, 2026"
+    "latest_title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "latest_year": "2023",
+    "latest_rating": "★★",
+    "latest_review": "Really not good.",
+    "latest_date": "Dec 07, 2026"
   }
 }
