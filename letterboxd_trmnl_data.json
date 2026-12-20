@@ -1,8 +1,28 @@
 {
   "merge_variables": {
     "user": "NicoleP",
-    "update_time": "Dec 19, 2026 11:36 AM",
+    "update_time": "Dec 20, 2026 02:07 PM",
     "movies": [
+      {
+        "title": "The Nightmare Before Christmas",
+        "year": "1993",
+        "rating": 3.0,
+        "rating_display": "★★★",
+        "review": "Christmas movie 2026 #4 🎅\nBone daddy??? I had never seen the is before and honestly, idk how people watch this as a child bc I was CREEPED OUT as an adult.",
+        "date": "Dec 20, 2026",
+        "date_short": "Dec 20",
+        "url": "https://letterboxd.com/nicolep/film/the-nightmare-before-christmas/"
+      },
+      {
+        "title": "Planes, Trains and Automobiles",
+        "year": "1987",
+        "rating": 4.0,
+        "rating_display": "★★★★",
+        "review": "Christmas movie 2026 #3 🎅\nI laughed a lot. I also spent a lot of time wondering how old Steve Martin is supposed to be/actually was because that man has not aged since the 80s.",
+        "date": "Dec 19, 2026",
+        "date_short": "Dec 19",
+        "url": "https://letterboxd.com/nicolep/film/planes-trains-and-automobiles/"
+      },
       {
         "title": "Big Girls Don't Cry",
         "year": "2026",
@@ -32,33 +52,13 @@
         "date": "Dec 12, 2026",
         "date_short": "Dec 12",
         "url": "https://letterboxd.com/nicolep/film/the-baltimorons/"
-      },
-      {
-        "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-        "year": "2023",
-        "rating": 2.0,
-        "rating_display": "★★",
-        "review": "Really not good.",
-        "date": "Dec 07, 2026",
-        "date_short": "Dec 07",
-        "url": "https://letterboxd.com/nicolep/film/the-hunger-games-the-ballad-of-songbirds-snakes/"
-      },
-      {
-        "title": "Bad Apples",
-        "year": "2025",
-        "rating": 3.0,
-        "rating_display": "★★★",
-        "review": "Not bad (apples)",
-        "date": "Nov 19, 2026",
-        "date_short": "Nov 19",
-        "url": "https://letterboxd.com/nicolep/film/bad-apples-2025/"
       }
     ],
     "total_activities": 5,
-    "latest_title": "Big Girls Don't Cry",
-    "latest_year": "2026",
-    "latest_rating": "★★★★",
-    "latest_review": "The way the small details transported me right back to teenage parties 😮‍💨 The director perfectly captured the essence of the time and the dialogue was all 10/10.",
-    "latest_date": "Dec 19, 2026"
+    "latest_title": "The Nightmare Before Christmas",
+    "latest_year": "1993",
+    "latest_rating": "★★★",
+    "latest_review": "Christmas movie 2026 #4 🎅\nBone daddy??? I had never seen the is before and honestly, idk how people watch this as a child bc I was CREEPED OUT as an adult.",
+    "latest_date": "Dec 20, 2026"
   }
 }
