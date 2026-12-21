@@ -1,8 +1,18 @@
 {
   "merge_variables": {
     "user": "NicoleP",
-    "update_time": "Dec 20, 2026 02:07 PM",
+    "update_time": "Dec 21, 2026 02:29 PM",
     "movies": [
+      {
+        "title": "It's a Wonderful Life",
+        "year": "1946",
+        "rating": 5.0,
+        "rating_display": "★★★★★",
+        "review": "Christmas movie 2026 #5🎅\nIs this my favourite Christmas movie of all time? Could be!",
+        "date": "Dec 21, 2026",
+        "date_short": "Dec 21",
+        "url": "https://letterboxd.com/nicolep/film/its-a-wonderful-life/1/"
+      },
       {
         "title": "The Nightmare Before Christmas",
         "year": "1993",
@@ -42,23 +52,13 @@
         "date": "Dec 18, 2026",
         "date_short": "Dec 18",
         "url": "https://letterboxd.com/nicolep/film/how-to-make-gravy/"
-      },
-      {
-        "title": "The Baltimorons",
-        "year": "2025",
-        "rating": 3.5,
-        "rating_display": "★★★½",
-        "review": "Christmas movie 2026 #1 🎅\nI had a few good chuckles but overall the questionable morals meant it was hard to fully get behind his one, especially at Christmas???",
-        "date": "Dec 12, 2026",
-        "date_short": "Dec 12",
-        "url": "https://letterboxd.com/nicolep/film/the-baltimorons/"
       }
     ],
     "total_activities": 5,
-    "latest_title": "The Nightmare Before Christmas",
-    "latest_year": "1993",
-    "latest_rating": "★★★",
-    "latest_review": "Christmas movie 2026 #4 🎅\nBone daddy??? I had never seen the is before and honestly, idk how people watch this as a child bc I was CREEPED OUT as an adult.",
-    "latest_date": "Dec 20, 2026"
+    "latest_title": "It's a Wonderful Life",
+    "latest_year": "1946",
+    "latest_rating": "★★★★★",
+    "latest_review": "Christmas movie 2026 #5🎅\nIs this my favourite Christmas movie of all time? Could be!",
+    "latest_date": "Dec 21, 2026"
   }
 }
